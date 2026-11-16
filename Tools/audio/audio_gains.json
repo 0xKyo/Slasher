@@ -1,0 +1,170 @@
+{
+ "music_01_BATTLEFIELD": {
+  "loudness_db": -17.7,
+  "peak_db": -0.0,
+  "gain_db": -2.27,
+  "gain": 0.7704
+ },
+ "music_02_EXPLORING_THIS_LAND": {
+  "loudness_db": -19.9,
+  "peak_db": -0.0,
+  "gain_db": -0.1,
+  "gain": 0.9889
+ },
+ "music_03_DARKNESS_MY_FRIEND": {
+  "loudness_db": -17.2,
+  "peak_db": -0.0,
+  "gain_db": -2.81,
+  "gain": 0.724
+ },
+ "music_06_AN_EVENING_AT_THE_TAVERN": {
+  "loudness_db": -15.0,
+  "peak_db": -0.0,
+  "gain_db": -4.96,
+  "gain": 0.565
+ },
+ "sfx_Beings_1__1_": {
+  "loudness_db": -21.5,
+  "peak_db": -3.9,
+  "gain_db": -3.44,
+  "gain": 0.6733
+ },
+ "sfx_Beings_1__2_": {
+  "loudness_db": -15.5,
+  "peak_db": -1.7,
+  "gain_db": -9.37,
+  "gain": 0.34
+ },
+ "sfx_Beings_1__3_": {
+  "loudness_db": -14.5,
+  "peak_db": -2.7,
+  "gain_db": -10.38,
+  "gain": 0.3027
+ },
+ "sfx_Beings_1__4_": {
+  "loudness_db": -33.0,
+  "peak_db": -14.4,
+  "gain_db": 8.06,
+  "gain": 2.5288
+ },
+ "sfx_Combat_5__1_": {
+  "loudness_db": -13.9,
+  "peak_db": -0.0,
+  "gain_db": -11.0,
+  "gain": 0.2818
+ },
+ "sfx_Combat_5__2_": {
+  "loudness_db": -15.1,
+  "peak_db": -0.0,
+  "gain_db": -9.79,
+  "gain": 0.3239
+ },
+ "sfx_Combat_5__3_": {
+  "loudness_db": -12.6,
+  "peak_db": -0.0,
+  "gain_db": -12.29,
+  "gain": 0.2429
+ },
+ "sfx_Combat_5__4_": {
+  "loudness_db": -15.9,
+  "peak_db": -0.0,
+  "gain_db": -8.99,
+  "gain": 0.3553
+ },
+ "sfx_Enchantment_1__1_": {
+  "loudness_db": -17.6,
+  "peak_db": -0.0,
+  "gain_db": -7.28,
+  "gain": 0.4323
+ },
+ "sfx_Enchantment_1__2_": {
+  "loudness_db": -8.7,
+  "peak_db": -0.0,
+  "gain_db": -16.2,
+  "gain": 0.155
+ },
+ "sfx_Enchantment_1__3_": {
+  "loudness_db": -8.6,
+  "peak_db": -0.0,
+  "gain_db": -16.31,
+  "gain": 0.1529
+ },
+ "sfx_Enchantment_1__4_": {
+  "loudness_db": -11.0,
+  "peak_db": -0.0,
+  "gain_db": -13.9,
+  "gain": 0.2018
+ },
+ "sfx_Orcs_1__1_": {
+  "loudness_db": -15.3,
+  "peak_db": -0.9,
+  "gain_db": -9.56,
+  "gain": 0.3325
+ },
+ "sfx_Orcs_1__2_": {
+  "loudness_db": -11.9,
+  "peak_db": -0.0,
+  "gain_db": -13.01,
+  "gain": 0.2237
+ },
+ "sfx_Orcs_1__3_": {
+  "loudness_db": -10.6,
+  "peak_db": -0.0,
+  "gain_db": -14.31,
+  "gain": 0.1925
+ },
+ "sfx_Orcs_1__4_": {
+  "loudness_db": -15.4,
+  "peak_db": -1.6,
+  "gain_db": -9.54,
+  "gain": 0.3332
+ },
+ "sfx_Swing_1__1_": {
+  "loudness_db": -13.3,
+  "peak_db": -0.0,
+  "gain_db": -11.62,
+  "gain": 0.2625
+ },
+ "sfx_Swing_1__2_": {
+  "loudness_db": -14.0,
+  "peak_db": -0.0,
+  "gain_db": -10.9,
+  "gain": 0.2852
+ },
+ "sfx_Swing_1__3_": {
+  "loudness_db": -14.1,
+  "peak_db": -0.0,
+  "gain_db": -10.79,
+  "gain": 0.2888
+ },
+ "sfx_Swing_1__4_": {
+  "loudness_db": -19.4,
+  "peak_db": -0.0,
+  "gain_db": -5.46,
+  "gain": 0.5332
+ },
+ "sfx_Sword_12__1_": {
+  "loudness_db": -12.7,
+  "peak_db": -0.0,
+  "gain_db": -12.2,
+  "gain": 0.2454
+ },
+ "sfx_Sword_12__2_": {
+  "loudness_db": -14.3,
+  "peak_db": -0.0,
+  "gain_db": -10.56,
+  "gain": 0.2966
+ },
+ "sfx_Sword_12__3_": {
+  "loudness_db": -13.0,
+  "peak_db": -0.0,
+  "gain_db": -11.91,
+  "gain": 0.2538
+ },
+ "sfx_Sword_12__4_": {
+  "loudness_db": -14.0,
+  "peak_db": -0.0,
+  "gain_db": -10.88,
+  "gain": 0.2858
+ }
+}

@@ -1,0 +1,21 @@
+﻿# Unreal generated
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Packaged/
+Packaged_Shipping/
+Build/
+.vs/
+*.sln
+*.slnx
+*.VC.db
+*.opensdf
+*.sdf
+*.suo
+*.xcodeproj
+# Misc
+Backup/
+UpgradeLog.htm
+__pycache__/
+Tools/logs/
